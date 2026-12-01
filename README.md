@@ -28,9 +28,9 @@ The data is synthetic (11 instruments across equities, rates, FX and commodities
 
 Metric definitions, schemas and quality rules are in [docs/data_contract.md](docs/data_contract.md).
 
-## Expected results
+## Results
 
-The run is seeded, so it is reproducible. The notebook's validation step confirms the Spark output matches these reference values:
+Run end to end on **Databricks Free Edition (serverless compute)**. The run is seeded, so it is reproducible, and the notebook's validation step confirmed the Spark output matches the NumPy reference:
 
 | Desk | 1-day VaR 99% | ES 97.5% | Annualized P&L vol | Worst day | Backtest exceptions (250 days) | Basel zone |
 |---|---|---|---|---|---|---|
